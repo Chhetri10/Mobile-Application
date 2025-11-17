@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Appointment Booking</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<style>
+body { margin: 0; font-family: Arial; }
+
+/* HAMBURGER ICON */
+#hamburger {
+  display: none;
+  background: #333;
+  color: white;
+  font-size: 28px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+/* NAVBAR MENU */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #333;
+  display: flex;
+}
+
+/* MENU LINKS */
+ul li a {
+  display: block;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: white;
+}
+
+ul li a:hover { background: #111; }
+
+/* MOBILE VIEW FIX — IMPORTANT */
+@media screen and (max-width: 600px) {
+  ul {
+    display: none;
+    flex-direction: column;
+
+    /* NEW FIXES */
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    z-index: 1000;   /* makes menu clickable */
+  }
+
+  ul.active {
+    display: flex;
+  }
+
+  #hamburger {
+    display: block;
+  }
+}
+
+/* FORM */
+.container {
+  padding: 20px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover { background: #555; }
+</style>
+
+</head>
+
+<body>
+
+<!-- HAMBURGER ICON -->
+<div id="hamburger">☰</div>
+
+<!-- NAVIGATION MENU -->
+<ul id="navLinks">
+  <li><a href="#">Home</a></li>
+  <li><a href="#">Book</a></li>
+  <li><a href="#">Appointments</a></li>
+  <li><a href="#">Contact</a></li>
+</ul>
+
+<!-- SIMPLE APPOINTMENT FORM -->
+<div class="container">
+  <h2>Book an Appointment</h2>
+
+  <label>Name:</label>
+  <input type="text" id="name" placeholder="Enter your name">
+
+  <label>Select Service:</label>
+  <select id="service">
+    <option>Doctor Consultation</option>
+    <option>Salon Appointment</option>
+    <option>Car Repair</option>
+  </select>
+
+  <label>Date:</label>
+  <input type="date" id="date">
+
+  <button id="bookBtn">Book Appointment</button>
+
+  <p id="output" style="margin-top:20px; font-weight:bold;"></p>
+</div>
+
+<script src="week-3_assign.js"></script>
+</body>
+</html>

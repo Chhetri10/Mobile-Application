@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hamburger icon </title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Default horizontal menu */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+/* Hamburger button (hidden by default) */
+#hamburger {
+  display: none;
+  background: #333;
+  color: white;
+  font-size: 28px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+/* Small screens */
+@media screen and (max-width: 600px) {
+  ul {
+    display: none;            /* Menu hidden initially */
+    flex-direction: column;
+  }
+
+  ul.active {
+    display: flex;            /* Show menu when active */
+  }
+
+  #hamburger {
+    display: block;           /* Show hamburger icon */
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- HAMBURGER ICON -->
+<div id="hamburger">☰</div>
+
+<!-- NAVIGATION MENU -->
+<ul id="navLinks">
+  <li><a href="#home">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#career">Career</a></li>   <!-- NEW OPTION ADDED -->
+</ul>
+
+<h2>Hamburger icon</h2>
+<p>Resize the browser window to see the effect.</p>
+
+<script src="mediaquerry.js"></script>
+
+</body>
+</html>
